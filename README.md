@@ -11,7 +11,16 @@ Keep the explanations that developers must review in a chosen language while pre
 - Delivery: a portable Agent Skill, persistent project or user instructions, a CLI, and a Markdown validator.
 - Runtime: Node.js 20 or later, with no runtime dependencies.
 
-The npm package is published as [`agent-language-policy`](https://www.npmjs.com/package/agent-language-policy). The portable Skill is available in the [GitHub `v0.1.0` release](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0). The Cursor Marketplace submission is under review, Gemini CLI Gallery automatic indexing is pending, and OpenAI and Claude directory submissions have not been made.
+## Public distribution
+
+| Channel | Publication path | Status |
+| --- | --- | --- |
+| [npm Registry](https://www.npmjs.com/package/agent-language-policy) | Published by the maintainers | `agent-language-policy@0.1.0` is public |
+| [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | Published by the maintainers | `v0.1.0` is public |
+| [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | Automatically indexed from the public repository | `human-decision-language` is listed |
+| [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | Automatically indexed from the public repository | Plugin `v0.1.0` is listed |
+
+The maintainers submitted the project to Cursor Marketplace, but it is not publicly listed and no review result is currently visible. Gemini CLI Gallery uses automatic discovery: its GitHub manifest index is complete, but the public Gallery feed remains stale. OpenAI and Claude public directory submissions have not been made. Direct installation from GitHub does not mean that the project is listed in an Agent's official marketplace.
 
 ## Install the portable Skill
 
@@ -91,7 +100,7 @@ Uninstalling removes only the managed block.
 
 ## Trust and compatibility
 
-Review the Skill and generated instruction block before installation. The installer creates a backup before changing an existing file and never grants tools or shell permissions. The file mappings for all five Agents are covered by automated tests, and the npm package and GitHub release are public. Cursor review and Gemini CLI Gallery indexing remain external pending steps; OpenAI and Claude directory submissions have not been made.
+Review the Skill and generated instruction block before installation. The installer creates a backup before changing an existing file and never grants tools or shell permissions. The file mappings for all five Agents are covered by automated tests. The verified public publication and directory listings are documented in [Public distribution](#public-distribution).
 
 See [Architecture](docs/architecture.md), [SECURITY.md](SECURITY.md), and [CHANGELOG.md](CHANGELOG.md) for design, project policies, and release history. Report ordinary problems through [GitHub Issues](https://github.com/cacohe/agent-language-policy/issues); report vulnerabilities through the private process in `SECURITY.md`.
 

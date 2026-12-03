@@ -4,6 +4,17 @@ Agent Language Policy 交付三项面向用户的核心能力，并通过一套 
 
 当前支持简体中文（`zh-CN`）、繁体中文（`zh-TW`）和韩文（`ko-KR`），支持 Codex、Claude Code、Cursor、Gemini CLI 和 GitHub Copilot。
 
+## 公开分发情况
+
+| 平台 | 发布或收录方式 | 状态 |
+| --- | --- | --- |
+| [npm Registry](https://www.npmjs.com/package/agent-language-policy) | 由维护者主动发布 | `agent-language-policy@0.1.0` 已公开发布 |
+| [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | 由维护者主动发布 | `v0.1.0` 已公开发布 |
+| [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | 从公开仓库自动索引 | `human-decision-language` 已收录 |
+| [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | 从公开仓库自动索引 | 插件 `v0.1.0` 已收录 |
+
+Cursor Marketplace 已主动提交但尚未公开上架，目前没有可见的审核结果。Gemini CLI Gallery 采用自动发现机制，GitHub manifest 已完成索引，但公开 Gallery feed 仍处于停更状态。OpenAI 和 Claude 公共目录从未提交。
+
 ## 可移植语言策略 Skill
 
 核心文件：`skills/human-decision-language/SKILL.md`

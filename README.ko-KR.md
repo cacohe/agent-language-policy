@@ -11,7 +11,16 @@
 - 제공 방식: 이식 가능한 Agent Skill, 프로젝트 또는 사용자 영구 지침, CLI, Markdown 검증기.
 - 런타임: Node.js 20 이상, 런타임 의존성 없음.
 
-npm 패키지가 게시되었습니다: [`agent-language-policy`](https://www.npmjs.com/package/agent-language-policy). portable Skill은 [GitHub `v0.1.0` 릴리스](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0)에 포함되어 있습니다. Cursor Marketplace 제출은 검토 중이고 Gemini CLI Gallery 자동 색인은 대기 중이며 OpenAI 및 Claude 디렉터리에는 아직 제출하지 않았습니다.
+## 공개 배포 현황
+
+| 플랫폼 | 게시 또는 등록 방식 | 상태 |
+| --- | --- | --- |
+| [npm Registry](https://www.npmjs.com/package/agent-language-policy) | 유지 관리자가 직접 게시 | `agent-language-policy@0.1.0` 공개 게시 완료 |
+| [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | 유지 관리자가 직접 게시 | `v0.1.0` 공개 게시 완료 |
+| [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | 공개 저장소에서 자동 색인 | `human-decision-language` 등록 완료 |
+| [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | 공개 저장소에서 자동 색인 | 플러그인 `v0.1.0` 등록 완료 |
+
+유지 관리자가 Cursor Marketplace에 프로젝트를 직접 제출했지만 현재 공개 목록에는 없으며 확인 가능한 검토 결과도 없습니다. Gemini CLI Gallery는 자동 검색 방식을 사용합니다. GitHub manifest 색인은 완료되었지만 공개 Gallery feed는 여전히 갱신되지 않고 있습니다. OpenAI 및 Claude 공개 디렉터리에는 제출한 적이 없습니다. GitHub에서 직접 설치할 수 있다는 사실이 해당 Agent의 공식 Marketplace 등록을 의미하지는 않습니다.
 
 ## portable Skill 설치
 
@@ -80,7 +89,7 @@ node /path/to/agent-language-policy/bin/agent-language-policy.mjs uninstall --ag
 node /path/to/agent-language-policy/bin/agent-language-policy.mjs uninstall --agent codex --scope project
 ```
 
-제거 시 도구가 관리하는 블록만 삭제합니다. 설치 프로그램은 기존 파일 변경 전에 백업을 만들고 Skill은 도구나 shell 권한을 사전 승인하지 않습니다. 다섯 에이전트의 파일 매핑은 자동화 테스트로 검증되며 npm 패키지와 GitHub 릴리스는 공개되어 있습니다. Cursor 검토와 Gemini CLI Gallery 색인은 외부 처리를 기다리고 있으며 OpenAI 및 Claude 디렉터리에는 아직 제출하지 않았습니다.
+제거 시 도구가 관리하는 블록만 삭제합니다. 설치 프로그램은 기존 파일 변경 전에 백업을 만들고 Skill은 도구나 shell 권한을 사전 승인하지 않습니다. 다섯 에이전트의 파일 매핑은 자동화 테스트로 검증됩니다. 확인된 공개 게시 및 디렉터리 등록 현황은 [공개 배포 현황](#공개-배포-현황)을 참조하세요.
 
 설계, 프로젝트 정책 및 기록은 [Architecture](docs/architecture.md), [SECURITY.md](SECURITY.md), [CHANGELOG.md](CHANGELOG.md)를 참조하세요. 일반적인 문제는 [GitHub Issues](https://github.com/cacohe/agent-language-policy/issues)에 제출하고 보안 취약점은 `SECURITY.md`의 비공개 절차로 보고하세요.
 

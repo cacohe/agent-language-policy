@@ -11,7 +11,16 @@
 - 交付形式：可攜式 Agent Skill、專案或使用者層級常駐指令、CLI 和 Markdown 驗證器。
 - 執行環境：Node.js 20 或更新版本，沒有執行階段相依套件。
 
-npm 套件已發佈為 [`agent-language-policy`](https://www.npmjs.com/package/agent-language-policy)，portable Skill 已包含在 [GitHub `v0.1.0` Release](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) 中。Cursor Marketplace 正在審核，Gemini CLI Gallery 等待自動收錄，OpenAI 與 Claude 目錄尚未提交。
+## 公開發佈狀態
+
+| 平台 | 發佈或收錄方式 | 狀態 |
+| --- | --- | --- |
+| [npm Registry](https://www.npmjs.com/package/agent-language-policy) | 由維護者主動發佈 | `agent-language-policy@0.1.0` 已公開發佈 |
+| [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | 由維護者主動發佈 | `v0.1.0` 已公開發佈 |
+| [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | 從公開儲存庫自動索引 | `human-decision-language` 已收錄 |
+| [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | 從公開儲存庫自動索引 | 外掛 `v0.1.0` 已收錄 |
+
+維護者已主動向 Cursor Marketplace 提交專案，但目前尚未公開上架，也沒有可見的審核結果。Gemini CLI Gallery 採用自動發現機制：GitHub manifest 已完成索引，但公開 Gallery feed 仍處於停更狀態。OpenAI 與 Claude 公開目錄從未提交。能夠從 GitHub 直接安裝不代表已進入對應 Agent 的官方市場。
 
 ## 安裝 portable Skill
 
@@ -80,7 +89,7 @@ node /path/to/agent-language-policy/bin/agent-language-policy.mjs uninstall --ag
 node /path/to/agent-language-policy/bin/agent-language-policy.mjs uninstall --agent codex --scope project
 ```
 
-解除安裝只會刪除工具管理的區塊。安裝器修改既有檔案前會建立備份，Skill 也不會預先授權工具或 shell 權限。五種 Agent 的檔案對應均有自動化測試，npm 套件與 GitHub Release 已公開；Cursor 審核與 Gemini CLI Gallery 收錄仍在等待外部處理，OpenAI 與 Claude 目錄尚未提交。
+解除安裝只會刪除工具管理的區塊。安裝器修改既有檔案前會建立備份，Skill 也不會預先授權工具或 shell 權限。五種 Agent 的檔案對應均有自動化測試。已核實的公開發佈與目錄收錄狀態請參閱[公開發佈狀態](#公開發佈狀態)。
 
 設計、專案政策與歷史請參閱[架構說明](docs/architecture.md)、[SECURITY.md](SECURITY.md) 和 [CHANGELOG.md](CHANGELOG.md)。一般問題請提交至 [GitHub Issues](https://github.com/cacohe/agent-language-policy/issues)，安全漏洞請依 `SECURITY.md` 的私密流程回報。
 
