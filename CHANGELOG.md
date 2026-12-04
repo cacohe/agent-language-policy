@@ -7,6 +7,7 @@ All notable changes to this project are documented in this file. The format is b
 ### Changed
 
 - Updated the installation and distribution documentation after the npm package and GitHub release became public.
+- Documented maintainer-published releases and automatically indexed public directory listings.
 
 ## [0.1.0] - 2026-11-09
 

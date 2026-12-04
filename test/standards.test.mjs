@@ -137,16 +137,48 @@ test('package ships synchronized public installation documentation', async () =>
     'README.ko-KR.md': /portable Skill.*만 설치/,
   };
   const publicationRequirements = {
-    'README.md': /npm package is published/i,
-    'README.zh-CN.md': /npm 包已发布/,
-    'README.zh-TW.md': /npm 套件已發佈/,
-    'README.ko-KR.md': /npm 패키지가 게시되었습니다/,
+    'README.md': /agent-language-policy@0\.1\.0.*is public/i,
+    'README.zh-CN.md': /agent-language-policy@0\.1\.0.*已公开发布/,
+    'README.zh-TW.md': /agent-language-policy@0\.1\.0.*已公開發佈/,
+    'README.ko-KR.md': /agent-language-policy@0\.1\.0.*공개 게시 완료/,
   };
   const distributionStatusRequirements = {
-    'README.md': /Cursor Marketplace submission is under review.*Gemini CLI Gallery automatic indexing is pending.*OpenAI and Claude directory submissions have not been made/i,
-    'README.zh-CN.md': /Cursor Marketplace 正在审核.*Gemini CLI Gallery 等待自动收录.*OpenAI 和 Claude 目录尚未提交/,
-    'README.zh-TW.md': /Cursor Marketplace 正在審核.*Gemini CLI Gallery 等待自動收錄.*OpenAI 與 Claude 目錄尚未提交/,
-    'README.ko-KR.md': /Cursor Marketplace 제출은 검토 중.*Gemini CLI Gallery 자동 색인은 대기 중.*OpenAI 및 Claude 디렉터리에는 아직 제출하지 않았습니다/,
+    'README.md': [
+      ['npm Registry publication', /npm Registry[^\n]*Published by the maintainers[^\n]*agent-language-policy@0\.1\.0[^\n]*is public/i],
+      ['GitHub release publication', /GitHub Releases[^\n]*Published by the maintainers[^\n]*v0\.1\.0[^\n]*is public/i],
+      ['skills.sh automatic indexing', /skills\.sh[^\n]*Automatically indexed from the public repository[^\n]*human-decision-language[^\n]*is listed/i],
+      ['Agent Plugins Directory automatic indexing', /Agent Plugins Directory[^\n]*Automatically indexed from the public repository[^\n]*Plugin[^\n]*v0\.1\.0[^\n]*is listed/i],
+      ['Cursor submission status', /maintainers submitted the project to Cursor Marketplace[^\n]*not publicly listed[^\n]*no review result is currently visible/i],
+      ['Gemini discovery status', /Gemini CLI Gallery uses automatic discovery[^\n]*GitHub manifest index is complete[^\n]*public Gallery feed remains stale/i],
+      ['OpenAI and Claude submission status', /OpenAI and Claude public directory submissions have not been made/i],
+    ],
+    'README.zh-CN.md': [
+      ['npm Registry publication', /npm Registry[^\n]*由维护者主动发布[^\n]*agent-language-policy@0\.1\.0[^\n]*已公开发布/],
+      ['GitHub release publication', /GitHub Releases[^\n]*由维护者主动发布[^\n]*v0\.1\.0[^\n]*已公开发布/],
+      ['skills.sh automatic indexing', /skills\.sh[^\n]*从公开仓库自动索引[^\n]*human-decision-language[^\n]*已收录/],
+      ['Agent Plugins Directory automatic indexing', /Agent Plugins Directory[^\n]*从公开仓库自动索引[^\n]*v0\.1\.0[^\n]*已收录/],
+      ['Cursor submission status', /已主动向 Cursor Marketplace 提交项目[^\n]*尚未公开上架[^\n]*没有可见的审核结果/],
+      ['Gemini discovery status', /Gemini CLI Gallery 采用自动发现机制[^\n]*GitHub manifest 已完成索引[^\n]*公开 Gallery feed 仍处于停更状态/],
+      ['OpenAI and Claude submission status', /OpenAI 和 Claude 公共目录从未提交/],
+    ],
+    'README.zh-TW.md': [
+      ['npm Registry publication', /npm Registry[^\n]*由維護者主動發佈[^\n]*agent-language-policy@0\.1\.0[^\n]*已公開發佈/],
+      ['GitHub release publication', /GitHub Releases[^\n]*由維護者主動發佈[^\n]*v0\.1\.0[^\n]*已公開發佈/],
+      ['skills.sh automatic indexing', /skills\.sh[^\n]*從公開儲存庫自動索引[^\n]*human-decision-language[^\n]*已收錄/],
+      ['Agent Plugins Directory automatic indexing', /Agent Plugins Directory[^\n]*從公開儲存庫自動索引[^\n]*v0\.1\.0[^\n]*已收錄/],
+      ['Cursor submission status', /已主動向 Cursor Marketplace 提交專案[^\n]*尚未公開上架[^\n]*沒有可見的審核結果/],
+      ['Gemini discovery status', /Gemini CLI Gallery 採用自動發現機制[^\n]*GitHub manifest 已完成索引[^\n]*公開 Gallery feed 仍處於停更狀態/],
+      ['OpenAI and Claude submission status', /OpenAI 與 Claude 公開目錄從未提交/],
+    ],
+    'README.ko-KR.md': [
+      ['npm Registry publication', /npm Registry[^\n]*유지 관리자가 직접 게시[^\n]*agent-language-policy@0\.1\.0[^\n]*공개 게시 완료/],
+      ['GitHub release publication', /GitHub Releases[^\n]*유지 관리자가 직접 게시[^\n]*v0\.1\.0[^\n]*공개 게시 완료/],
+      ['skills.sh automatic indexing', /skills\.sh[^\n]*공개 저장소에서 자동 색인[^\n]*human-decision-language[^\n]*등록 완료/],
+      ['Agent Plugins Directory automatic indexing', /Agent Plugins Directory[^\n]*공개 저장소에서 자동 색인[^\n]*v0\.1\.0[^\n]*등록 완료/],
+      ['Cursor submission status', /Cursor Marketplace에 프로젝트를 직접 제출[^\n]*공개 목록에는 없으며[^\n]*확인 가능한 검토 결과도 없습니다/],
+      ['Gemini discovery status', /Gemini CLI Gallery는 자동 검색 방식을 사용[^\n]*GitHub manifest 색인은 완료[^\n]*공개 Gallery feed는 여전히 갱신되지 않고 있습니다/],
+      ['OpenAI and Claude submission status', /OpenAI 및 Claude 공개 디렉터리에는 제출한 적이 없습니다/],
+    ],
   };
   const readmes = await Promise.all(Object.keys(readmeRequirements)
     .map(async (path) => [path, await readFile(new URL(`../${path}`, import.meta.url), 'utf8')]));
@@ -176,9 +208,13 @@ test('package ships synchronized public installation documentation', async () =>
     assert.match(readme, /https:\/\/github\.com\/cacohe\/agent-language-policy\/issues/);
     assert.doesNotMatch(readme, /CONTRIBUTING\.md/);
     assert.match(readme, publicationRequirements[path], `${path} must state that the npm package is published`);
-    assert.match(readme, distributionStatusRequirements[path], `${path} must describe pending directory publication accurately`);
+    for (const [channel, requirement] of distributionStatusRequirements[path]) {
+      assert.match(readme, requirement, `${path} must describe ${channel} accurately`);
+    }
     assert.match(readme, /https:\/\/www\.npmjs\.com\/package\/agent-language-policy/);
     assert.match(readme, /https:\/\/github\.com\/cacohe\/agent-language-policy\/releases\/tag\/v0\.1\.0/);
+    assert.match(readme, /https:\/\/www\.skills\.sh\/cacohe\/agent-language-policy\/human-decision-language/);
+    assert.match(readme, /https:\/\/agent-plugins\.directory\/cacohe\/agent-language-policy/);
     assert.doesNotMatch(readme, /npm[^\n]*(not yet published|尚未发布|尚未發佈|아직 게시되지)/i);
   }
 
