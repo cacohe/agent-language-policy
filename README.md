@@ -19,8 +19,9 @@ Keep the explanations that developers must review in a chosen language while pre
 | [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | Published by the maintainers | `v0.1.0` is public |
 | [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | Automatically indexed from the public repository | `human-decision-language` is listed |
 | [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | Automatically indexed from the public repository | Plugin `v0.1.0` is listed |
+| [Agensi](https://www.agensi.io/skills/human-decision-language) | Published by creator `caco` | `human-decision-language` is publicly listed for free |
 
-The maintainers submitted the project to Cursor Marketplace, but it is not publicly listed and no review result is currently visible. Gemini CLI Gallery uses automatic discovery: its GitHub manifest index is complete, but the public Gallery feed remains stale. OpenAI and Claude public directory submissions have not been made. Direct installation from GitHub does not mean that the project is listed in an Agent's official marketplace.
+The maintainers submitted the project to Cursor Marketplace, but it is not publicly listed and no review result is currently visible. Gemini CLI Gallery uses automatic discovery: its GitHub manifest index is complete, but the public Gallery feed remains stale. OpenAI and Claude public directory submissions have not been made. MCP Market listing status remains unconfirmed. Direct installation from GitHub does not mean that the project is listed in an Agent's official marketplace.
 
 ## Install the portable Skill
 
