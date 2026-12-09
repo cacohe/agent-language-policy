@@ -12,8 +12,10 @@ Agent Language Policy 交付三项面向用户的核心能力，并通过一套 
 | [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | 由维护者主动发布 | `v0.1.0` 已公开发布 |
 | [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | 从公开仓库自动索引 | `human-decision-language` 已收录 |
 | [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | 从公开仓库自动索引 | 插件 `v0.1.0` 已收录 |
+| [Agensi](https://www.agensi.io/skills/human-decision-language) | 由创建者 `caco` 发布 | `human-decision-language` 已免费公开上架 |
+| MCP Market | 已连接或导入到所有者工作区 | `human-decision-language` 尚未发布 |
 
-Cursor Marketplace 已主动提交但尚未公开上架，目前没有可见的审核结果。Gemini CLI Gallery 采用自动发现机制，GitHub manifest 已完成索引，但公开 Gallery feed 仍处于停更状态。OpenAI 和 Claude 公共目录从未提交。
+Cursor Marketplace 已主动提交但尚未公开上架，目前没有可见的审核结果。Gemini CLI Gallery 采用自动发现机制，GitHub manifest 已完成索引，但公开 Gallery feed 仍处于停更状态。OpenAI 和 Claude 公共目录从未提交。在 MCP Market 中，已连接或已导入不等于已经发布；截至 2026-12-09，`human-decision-language` 仍未发布。
 
 ## 可移植语言策略 Skill
 

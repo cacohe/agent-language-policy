@@ -19,8 +19,10 @@
 | [GitHub Releases](https://github.com/cacohe/agent-language-policy/releases/tag/v0.1.0) | 由維護者主動發佈 | `v0.1.0` 已公開發佈 |
 | [skills.sh](https://www.skills.sh/cacohe/agent-language-policy/human-decision-language) | 從公開儲存庫自動索引 | `human-decision-language` 已收錄 |
 | [Agent Plugins Directory](https://agent-plugins.directory/cacohe/agent-language-policy) | 從公開儲存庫自動索引 | 外掛 `v0.1.0` 已收錄 |
+| [Agensi](https://www.agensi.io/skills/human-decision-language) | 由建立者 `caco` 發佈 | `human-decision-language` 已免費公開上架 |
+| MCP Market | 已連接或匯入至擁有者工作區 | `human-decision-language` 尚未發佈 |
 
-維護者已主動向 Cursor Marketplace 提交專案，但目前尚未公開上架，也沒有可見的審核結果。Gemini CLI Gallery 採用自動發現機制：GitHub manifest 已完成索引，但公開 Gallery feed 仍處於停更狀態。OpenAI 與 Claude 公開目錄從未提交。能夠從 GitHub 直接安裝不代表已進入對應 Agent 的官方市場。
+維護者已主動向 Cursor Marketplace 提交專案，但目前尚未公開上架，也沒有可見的審核結果。Gemini CLI Gallery 採用自動發現機制：GitHub manifest 已完成索引，但公開 Gallery feed 仍處於停更狀態。OpenAI 與 Claude 公開目錄從未提交。在 MCP Market 中，已連接或已匯入不代表已發佈；截至 2026-12-09，`human-decision-language` 仍未發佈。能夠從 GitHub 直接安裝不代表已進入對應 Agent 的官方市場。
 
 ## 安裝 portable Skill
 
